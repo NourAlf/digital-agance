@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "tailwindcss";
+
+:root {
+  --primary-color: #4A90E2;
+  --secondary-color: #F5F7FA;
+  --text-dark: #333333;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.bg-light-blue {
+  background-color: #F8FAFE;
+}
+
+.text-primary-agency {
+  color: #4A90E2;
+  letter-spacing: 0.1em;
+}
+
+.btn-primary-agency {
+  background-color: #4A90E2;
+  border-color: #4A90E2;
+  padding: 12px 32px;
+  border-radius: 12px;
+  color: white;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary-agency:hover {
+  background-color: #357ABD;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(74, 144, 226, 0.3);
+}
+
+.font-monospace {
+  font-family: 'JetBrains Mono', monospace !important;
+}
+
+section {
+  padding: 100px 0;
+}
+
+@media (max-width: 991.98px) {
+  section {
+    padding: 60px 0;
+  }
+}
